@@ -1,0 +1,5 @@
+outcome,sample,leaves,contributing_pages,per100,low,high
+y_tall,all,43,50,-0.00191,-0.04472,0.03505
+y_tall,trim,42,49,-0.02548,-0.06652,0.02724
+y_other,all,43,50,0.02173,-0.00748,0.05436
+y_other,trim,42,49,0.01531,-0.0223,0.06073

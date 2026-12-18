@@ -1,0 +1,7 @@
+test,kind,low,high,n,pages,initial_y,hit_ids
+pooled,gap,50,78,12,8,3,f48v.10.w4 f48v.10.w9 f48v.11.w3
+pooled,space,50,78,117,46,4,f6r.5.w4 f51v.11.w3 f52v.12.w3 f66v.1.w3
+omit_f48v,gap,50,78,7,7,0,
+omit_f48v,space,50,78,117,46,4,f6r.5.w4 f51v.11.w3 f52v.12.w3 f66v.1.w3
+shared_pages,gap,50,78,4,4,0,
+shared_pages,space,50,78,13,4,0,

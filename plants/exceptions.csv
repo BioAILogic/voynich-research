@@ -1,0 +1,9 @@
+sample,reading,locus,left,right,opener,hit,bare,examples
+two,IT,f23r.9,oly,daiin,0,1,0,y on left -> ol ydaiin @ f18r.10#4
+two,IT,f28v.7,sho,tco,1,0,1,
+two,IT,f40r.8,aim,kcheo,1,0,1,
+local_P0,ZL,f23r.9,oly,daiin,0,1,0,y on left -> ol ydaiin @ f18r.10#4
+local_P0,IT,f23r.9,oly,daiin,0,1,0,y on left -> ol ydaiin @ f18r.10#4
+local_P0,IT,f28v.7,sho,tco,1,0,1,
+local_P0,IT,f40r.8,aim,kcheo,1,0,1,
+local_P0,shared,f23r.9,oly,daiin,0,1,0,y on left -> ol ydaiin @ f18r.10

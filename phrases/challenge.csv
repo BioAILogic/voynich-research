@@ -1,0 +1,17 @@
+reading,condition,actual,observed_eligible,exact_p_ge,mean_count,minimum,maximum,p_ge
+ZL,long,3,1740,1/12,1.3467,0,3,0.0868
+ZL,long_A,3,723,1/12,1.3467,0,3,0.0868
+ZL,long_B,0,1017,1,0.0,0,0,1.0
+ZL,long_no_daiin,1,1533,1/2,0.4951,0,1,0.4952
+ZL,short,0,267,1,0.0,0,0,1.0
+ZL,short_A,0,37,1,0.0,0,0,1.0
+ZL,short_B,0,230,1,0.0,0,0,1.0
+ZL,short_no_daiin,0,239,1,0.0,0,0,1.0
+IT,long,4,2512,1/36,1.6739,0,4,0.0298
+IT,long_A,4,1065,1/36,1.6739,0,4,0.0298
+IT,long_B,0,1447,1,0.0,0,0,1.0
+IT,long_no_daiin,2,2240,1/6,0.8358,0,2,0.1686
+IT,short,0,363,1,0.0,0,0,1.0
+IT,short_A,0,58,1,0.0,0,0,1.0
+IT,short_B,0,305,1,0.0,0,0,1.0
+IT,short_no_daiin,0,328,1,0.0,0,0,1.0

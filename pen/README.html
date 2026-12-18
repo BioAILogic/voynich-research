@@ -1,0 +1,109 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+ <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'">
+ <title>Does y prepare the pen for a gallows? · Voynich</title>
+ <style>*{box-sizing:border-box}body{max-width:885px;padding:24px;margin:0 auto 55px;color:#213e37;background:#faf9f2;font:17px/1.65 system-ui,sans-serif;overflow-wrap:anywhere}nav,footer{font:600 12px/1.6 monospace;letter-spacing:1px;text-transform:uppercase;display:flex;justify-content:space-between;gap:4px;flex-wrap:wrap;border-bottom:1px solid #aebfb5;padding:12px 0}footer{margin-top:42px}
+ a{color:#17665c;text-underline-offset:3px}a:hover{color:#973f21}h1,h2,h3{font:400 33px/1.15 Georgia,serif;letter-spacing:-.7px;margin:1.2em 0 .45em}h1{font-size:clamp(36px,5.5vw,53px);margin-top:.7em}h3{font-size:24px}code{font: .92em monospace;color:#8a4228;background:#efece2}pre{padding:18px;background:#efece2;overflow:auto;line-height:1.45}li{margin:8px 0}.scroll{overflow:auto}table{width:100%;font-size:15px;text-align:left;border-collapse:collapse;min-width:500px;overflow-wrap:normal}th,td{border-bottom:1px solid #c8d3c9;padding:10px;vertical-align:top}th{background:#e5ebe3}h1+p{font-size:15px;color:#43695f}
+ </style></head><body><nav><a href="../index.html">← Voynich research</a><a href="README.md">Markdown source</a></nav><main><h1>Does y prepare the pen for a gallows?</h1>
+<p>18 December 2026 · <a href="design.html">Design before inspecting these outcomes</a> · <a href="sample.csv">Site selection</a> · <a href="letters.csv">Letter measurements</a> · <a href="ink.csv">Scan checks</a></p>
+<p><strong>Only one of 35 post-plant y–gallows pairs touches in the traced ink.</strong> That makes a routine, visibly joined entry stroke unlikely in this sample. A short separate mark could still help the writer position the hand. A static scan cannot reveal stroke order, motion, timing or the writer’s reason for choosing a spelling.</p>
+<p>In the EVA transcription, <code>k t p f</code> are tall signs called gallows. We use <code>y</code> and these letters as labels with no assumed sound. <a href="https://www.voynich.ninja/archive/index.php/thread-2945-2.html">Emma May Smith and MarcoP, September 2019</a>, already discussed the frequency of <code>yk</code> and <code>yt</code> after drawings. We asked what the <em>ink</em> would look like if the first sign helped launch the second.</p>
+<p>See the <a href="../spacing/README.html">empty-space comparison</a> for what happens when the same width contains no visible drawing.</p>
+<h2>Does a longer jump make y more likely?</h2>
+<p>Of 353 Herbal interruptions shared by two readings, 283 had an unambiguous consecutive word-box match on a verified scan. A single unblinded inspection kept 270 with a visible obstacle. Requiring at least two EVA characters on both sides leaves <strong>253 sites on 63 pages</strong>. The two readings describe the same book. The geometry is based on one map.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Width between flanking word boxes</th>
+<th align="right">Begins with y + gallows</th>
+<th align="right">Begins with y + another sign</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>29–170 px</td>
+<td align="right">18/128 (14.1%)</td>
+<td align="right">2/128</td>
+</tr>
+<tr>
+<td>171–799 px</td>
+<td align="right">17/125 (13.6%)</td>
+<td align="right">8/125</td>
+</tr>
+</tbody></table></div>
+<p>These are distances across the drawing <strong>and surrounding white space</strong>. They do not measure stroke length. The median split is descriptive. Holding page and position third fixed, the estimated change per additional 100 px was <strong>−0.19 percentage points</strong> (95% interval −4.47 to +3.51). For other y initials it was +2.17 (−0.75 to +5.44). These ranges allow effects in either direction.</p>
+<p><a href="width.csv">Width model</a> · <a href="bins.csv">Bins</a>. The linear probability fit removes page means and adjusts for the third of the token sequence occupied by the left token. Fifty pages on 43 numbered leaves have at least two usable gaps. We resample those leaves with replacement 9,999 times, seed 18122026. We report percentile limits and a sensitivity analysis excluding widths above the 95th percentile. The CSV uses proportions. The intervals omit systematic transcription and mapping errors.</p>
+<h2>Does the pen leave a visible join?</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>First two signs and position</th>
+<th align="right">Adjacent mask pixels</th>
+<th align="right">Median closest distance</th>
+<th align="right">Scan bridge at 130</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>y + gallows after a plant</td>
+<td align="right">1/35</td>
+<td align="right">8.00 px</td>
+<td align="right">1/35</td>
+</tr>
+<tr>
+<td>y + gallows after a space</td>
+<td align="right">6/84</td>
+<td align="right">9.74 px</td>
+<td align="right">2/80</td>
+</tr>
+<tr>
+<td>y + gallows at a new line</td>
+<td align="right">2/24</td>
+<td align="right">8.62 px</td>
+<td align="right">1/24</td>
+</tr>
+<tr>
+<td>o + gallows after a plant</td>
+<td align="right">1/33</td>
+<td align="right">8.00 px</td>
+<td align="right">untested</td>
+</tr>
+<tr>
+<td>y + other sign after a plant</td>
+<td align="right">0/10</td>
+<td align="right">8.62 px</td>
+<td align="right">untested</td>
+</tr>
+</tbody></table></div>
+<p><a href="summary.csv">Full comparison</a>. Only <a href="https://collections.library.yale.edu/iiif/2/1006094/full/full/0/default.jpg">f10r.10.w6</a>, <code>ytoiin</code>, touches after a plant. Its scan bridge survives thresholds 130 and 150 but disappears at 110. At 110, 0 of 25 legible cases bridge, and ten others have too little dark ink. All 35 map assignments are automatic. We consulted the images for all 35 without independently tracing each sign.</p>
+<ul>
+<li>We measure the minimum Euclidean distance between pixel centres assigned to the two signs. Touch includes diagonal neighbours. Overlapping horizontal extents alone can mean that one stroke passes <strong>above</strong> another. The signed gap in the table is a box measurement.</li>
+<li>In the unmodified Yale scans we took the enclosing rectangle of both boxes and tested 8-connected components below each greyscale threshold. One component must include at least 20% of the dark seed pixels from each mask. We omit a test if either rounded-up minimum is below three pixels. A blank is unscorable. Other ink can create a bridge. Faint or worn strokes can lose one. The scan test uses the same masks for location and seeds.</li>
+<li><code>sample.csv</code> retains every selected plant gap but restricts the comparison sites to relevant initial letters and resolvable word IDs. Use the interruption study for frequency denominators. <code>letters.csv</code> additionally requires the first two map signs to be single EVA letters with usable masks in the same image. Each pair of corners in <code>x0,y0,…,x3,y3</code> describes one sign. In <code>summary.csv</code>, <code>human</code> counts owner-labelled word records. This is separate from the visual screen for obstacles.</li>
+</ul>
+<h2>Hold the spelling still</h2>
+<p><a href="matches.csv">All paired comparisons</a>. Average repeated measurements within a condition before subtracting. Every page and spelling counts once. Positive differences mean more separation or greater height in the first condition.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Same spelling after a plant and a space</th>
+<th align="right">Increase in closest distance after the plant</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>f1v.7 <code>ykol</code>, both on this row</td>
+<td align="right">+2.96 px</td>
+</tr>
+<tr>
+<td>f26r.4 <code>ytedy</code>, references on rows 2 and 4</td>
+<td align="right">+8.94 px</td>
+</tr>
+<tr>
+<td>f48v.7 <code>ypchedy</code>, reference on row 1</td>
+<td align="right">+4.00 px</td>
+</tr>
+</tbody></table></div>
+<p>These are the only three such matches. All three are farther apart after the plant, despite the slightly smaller pooled median. The signed box gaps are mixed. Mean gallows height differs by −1.5 px. Matching on section, hand and Currier class across pages gives eight spelling groups, with mean distance difference +1.72 px. No same-page spelling also matched a line change in this comparison.</p>
+<p><strong>Height warning.</strong> Pooling positions gives ten page-and-remainder comparisons of <code>y</code> plus gallows versus a bare gallows. Eight are shorter after y, one tied, one taller. Mean difference −7.55 px. The largest difference, −34 px on f50r, compares two line starts. The reference box at f50r.4.w1 includes ink from another row. Omitting that comparison gives −4.61 px. Both are retained for audit. Only f8v <code>ytchy/tchy</code> (−16 px) and f9v <code>ytoldy/toldy</code> (0 px) have a post-plant y in this test. There is no bare post-plant control here. Height cannot decide the restart question.</p>
+<h2>Reproduction and credits</h2>
+<p>Run <code>python3 analyse.py reproduced</code> in this folder with NumPy. It reads the three supplied measurement tables and rebuilds the four result tables. Use <code>python3 check.py</code> for data checks. Optional raw checks require the interruption site table, the visual screen, original Yale scans, Pillow and the <a href="https://ryanallen.com/voynich/glyph-map.html">22 November 2026 glyph map</a>. The source digest is fixed in <a href="measure.py">measure.py</a>. The source archive is external.</p>
+<p>Ryan Allen, Voynich glyph map, ryanallen.com/voynich · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Tracers include nablator, christopear, Shlomo1, EMZS and powder9. We selected matched sites, converted word boxes and masks to coordinates, distances and contact indicators, and compared the images independently of the mask edges. Underlying Zandbergen–Landini 3b transcription (CC0), Voynichese project word boxes (Apache 2.0) and <a href="https://collections.library.yale.edu/catalog/2002046">Beinecke MS 408, Yale University</a>.</p>
+<p>AI-assisted exploratory study. Codex performed the analysis. Gemini 4 Neon High challenged the design and interpretation. A separate Codex review checked masks, scans, widths and matches. All three work from one manuscript.</p>
+</main><footer><a href="../index.html#explore">Explore the evidence</a><a href="../SOURCES.html">Sources &amp; credits</a></footer></body></html>

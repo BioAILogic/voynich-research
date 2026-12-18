@@ -1,0 +1,21 @@
+reading,page,leaf,group,kind,locus,next_row,slot,third,ordinal,copies,left,right,substantial,daiin,y_pre,y_post,d_post,s_post,y_stem,movable,separate,distinct,repeats,hit,other,examples
+ZL,f6r,6,H1A,wrap,f6r.9,f6r.10,5,2,1,1,chory,tchor,1,0,1,0,0,0,0,1,1,left,0,1,0,y on left -> chor ytchor @ f15v.5#3
+ZL,f8v,8,H1A,space,f8v.12,f8v.12,2,0,1,1,cho,rol,1,0,0,0,0,0,0,0,0,,0,0,1,r on right -> chor ol @ f15v.8#2
+ZL,f14r,14,H1A,wrap,f14r.2,f14r.3,6,2,1,1,okol,ydaiin,1,1,0,1,0,0,1,1,1,right,0,1,0,y on right -> okoly daiin @ f22r.1#7
+ZL,f21v,21,H1A,space,f21v.6,f21v.6,1,0,1,1,sho,tsho,1,0,0,0,0,0,0,0,0,,0,0,1,t on right -> shot sho @ f29v.4#8
+ZL,f29v,29,H1A,space,f29v.4,f29v.4,7,2,1,1,shot,sho,1,0,0,0,0,1,0,0,0,,0,0,1,t on left -> sho tsho @ f21v.6#1
+IT,f6r,6,H1A,wrap,f6r.9,f6r.10,5,2,1,1,chory,tchor,1,0,1,0,0,0,0,1,1,left,0,1,0,y on left -> chor ytchor @ f15v.5#3
+IT,f8v,8,H1A,space,f8v.12,f8v.12,2,0,1,1,cho,rol,1,0,0,0,0,0,0,0,0,,0,0,1,r on right -> chor ol @ f15v.8#2
+IT,f14r,14,H1A,wrap,f14r.2,f14r.3,7,2,1,1,okol,ydaiin,1,1,0,1,0,0,1,1,1,right,0,1,0,y on right -> okoly daiin @ f22r.1#7
+IT,f23r,23,H1A,gap,f23r.9,f23r.9,10,2,2,2,oly,daiin,1,1,1,0,1,0,0,1,1,left,0,1,0,y on left -> ol ydaiin @ f18r.10#4
+IT,f27r,27,H1A,space,f27r.8,f27r.8,3,1,1,1,tchol,dy,1,0,0,0,1,0,0,0,0,,0,0,1,l on left -> tcho ldy @ f32v.2#6
+IT,f29v,29,H1A,space,f29v.4,f29v.4,7,2,1,1,shot,sho,1,0,0,0,0,1,0,0,0,,0,0,1,t on left -> sho tsho @ f21v.6#1
+IT,f32v,32,H1A,space,f32v.2,f32v.2,6,2,1,1,tcho,ldy,1,0,0,0,0,0,0,0,0,,0,0,1,l on right -> tchol dy @ f27r.8#3
+IT,f37r,37,H1A,space,f37r.9,f37r.9,7,2,1,1,otcho,lol,1,0,0,0,0,0,0,0,0,,0,0,1,l on right -> otchol ol @ f44r.9#1
+IT,f49r,49,H1A,space,f49r.3,f49r.3,6,2,1,1,cheo,raiin,1,0,0,0,0,0,0,0,0,,0,0,1,r on right -> cheor aiin @ f96v.9#3
+IT,f87v,87,H1A,gap,f87v.14,f87v.14,5,2,1,1,old,aiin,1,0,0,0,0,0,0,0,0,,0,0,1,"d on left -> ol daiin @ f22r.5#1,f23r.7#9"
+IT,f96v,96,H1A,space,f96v.9,f96v.9,3,2,1,1,cheor,aiin,1,0,0,0,0,0,0,0,0,,0,0,1,r on left -> cheo raiin @ f49r.3#7
+shared,f6r,6,H1A,wrap,f6r.9,f6r.10,5,2,1,1,chory,tchor,1,0,1,0,0,0,0,1,1,left,0,1,0,y on left -> chor ytchor @ f15v.5
+shared,f8v,8,H1A,space,f8v.12,f8v.12,2,0,1,1,cho,rol,1,0,0,0,0,0,0,0,0,,0,0,1,r on right -> chor ol @ f15v.8
+shared,f14r,14,H1A,wrap,f14r.2,f14r.3,6,2,1,1,okol,ydaiin,1,1,0,1,0,0,1,1,1,right,0,1,0,y on right -> okoly daiin @ f22r.1
+shared,f29v,29,H1A,space,f29v.4,f29v.4,7,2,1,1,shot,sho,1,0,0,0,0,1,0,0,0,,0,0,1,t on left -> sho tsho @ f21v.6

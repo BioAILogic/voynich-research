@@ -1,0 +1,11 @@
+reading,sample,against,match,measure,leaves,gaps,hits,gap_rate,control_rate,difference,low,high
+shared,visible,space,page+third,y_post,45,253,45,0.177866,0.041615,0.136251,0.08856,0.190888
+shared,visible,space,page+third,y_pre,45,253,116,0.458498,0.352762,0.105736,0.036024,0.176051
+shared,visible,space,page+third,yy,45,253,20,0.079051,0.015388,0.063663,0.02646,0.106434
+shared,visible,space,page+third,yg,45,253,35,0.13834,0.03309,0.10525,0.064573,0.148461
+shared,visible,space,page+third,bare,45,253,0,0.0,0.066637,-0.066637,-0.08645,-0.047783
+shared,visible,space,page+x_fifth,y_post,44,250,45,0.18,0.03761,0.14239,0.090947,0.20268
+shared,visible,space,page+x_fifth,y_pre,44,250,114,0.456,0.35838,0.09762,0.014266,0.183537
+shared,visible,space,page+x_fifth,yy,44,250,20,0.08,0.020521,0.059479,0.02341,0.100976
+shared,visible,space,page+x_fifth,yg,44,250,35,0.14,0.029171,0.110829,0.07029,0.155222
+shared,visible,space,page+x_fifth,bare,44,250,0,0.0,0.085552,-0.085552,-0.11688,-0.055477

@@ -1,0 +1,186 @@
+[
+  {
+    "id": "spacing",
+    "title": "Distance or interruption?",
+    "summary": "Only ten plant gaps have a clear same-page blank within five pixels. The role of distance is unresolved.",
+    "keywords": [
+      "width",
+      "spacing",
+      "blank",
+      "empty",
+      "obstacle",
+      "plant",
+      "handwriting",
+      "mechanics",
+      "f48v",
+      "y",
+      "gallows"
+    ],
+    "start": "spacing/README.md",
+    "evidence": [
+      "spacing/sites.csv",
+      "spacing/screen.csv",
+      "spacing/matched.csv",
+      "spacing/pairs.csv",
+      "spacing/sensitivity.csv",
+      "spacing/slopes.csv",
+      "spacing/widths.csv",
+      "spacing/compare.py",
+      "spacing/check.py"
+    ]
+  },
+  {
+    "id": "pen",
+    "title": "Does y prepare the pen?",
+    "summary": "35 post-plant pairs. One possible join.",
+    "keywords": [
+      "gallows",
+      "yk",
+      "yt",
+      "yp",
+      "yf",
+      "ink",
+      "nib",
+      "contact",
+      "clearance",
+      "spacing",
+      "k",
+      "t",
+      "p",
+      "f",
+      "writing",
+      "mechanics",
+      "paleography",
+      "palaeography"
+    ],
+    "start": "pen/README.md",
+    "evidence": [
+      "pen/summary.csv",
+      "pen/letters.csv",
+      "pen/matches.csv",
+      "pen/ink.csv",
+      "pen/sample.csv",
+      "pen/width.csv",
+      "pen/bins.csv",
+      "pen/check.py",
+      "pen/analyse.py"
+    ]
+  },
+  {
+    "id": "plants",
+    "title": "Writing around plants",
+    "summary": "330 shared interruptions with at least two characters on each side. 253 passed the visual and mapping checks.",
+    "keywords": [
+      "wandering",
+      "y",
+      "double",
+      "y",
+      "interruption",
+      "stem",
+      "flower",
+      "gap",
+      "drawing",
+      "f23r",
+      "f18r",
+      "ol",
+      "ydaiin"
+    ],
+    "start": "plants/README.md",
+    "evidence": [
+      "plants/visual.csv",
+      "plants/position.csv",
+      "plants/counts.csv",
+      "plants/secondary.csv",
+      "plants/exceptions.csv",
+      "plants/methods.md",
+      "plants/study.py"
+    ]
+  },
+  {
+    "id": "phrases",
+    "title": "Repeated phrases across lines",
+    "summary": "One shared three-token repeat, on f77r itself. None on another matched leaf.",
+    "keywords": [
+      "oral",
+      "tradition",
+      "speech",
+      "phonetics",
+      "respace",
+      "wrap",
+      "f77r",
+      "daiin",
+      "line",
+      "breaks"
+    ],
+    "start": "phrases/README.md",
+    "evidence": [
+      "phrases/counts.csv",
+      "phrases/challenge.csv",
+      "phrases/gaps.csv",
+      "phrases/methods.md",
+      "phrases/audit.py"
+    ]
+  },
+  {
+    "id": "corpus",
+    "title": "Which letter follows y?",
+    "summary": "Compare qo with o on the same page, holding the rest of the word fixed.",
+    "keywords": [
+      "statistics",
+      "association",
+      "q",
+      "y.q",
+      "hand",
+      "bathing",
+      "stars",
+      "EVA",
+      "odds",
+      "phonetics"
+    ],
+    "start": "corpus/README.md",
+    "evidence": [
+      "corpus/odds.csv",
+      "corpus/strata.csv",
+      "corpus/pairing.py"
+    ]
+  },
+  {
+    "id": "botany",
+    "title": "Plant comparisons",
+    "summary": "363 viewing units and 1,089 organ records. Candidate names remain provisional.",
+    "keywords": [
+      "root",
+      "leaves",
+      "flower",
+      "reproductive",
+      "taxonomy",
+      "botanical",
+      "identification",
+      "folio"
+    ],
+    "start": "botany/README.md",
+    "evidence": [
+      "botany/units.csv",
+      "botany/organs.csv",
+      "botany/comparisons.csv",
+      "botany/candidates.csv"
+    ]
+  },
+  {
+    "id": "baden",
+    "title": "Baden and Zurzach",
+    "summary": "A 1553 printed witness attributes a source to 1489. The manuscript link is open.",
+    "keywords": [
+      "geography",
+      "baths",
+      "Verena",
+      "Gessner",
+      "Gundelfinger",
+      "Aargau",
+      "historical",
+      "provenance"
+    ],
+    "start": "baden/README.md",
+    "evidence": []
+  }
+]
